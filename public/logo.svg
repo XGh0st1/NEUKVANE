@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" fill="none" role="img" aria-label="NEUKVANE">
+  <title>NEUKVANE</title>
+
+  <!-- ═══ NEUKVANE ANGULAR RIBBON N-MARK ═══════════════════════════════════ -->
+  <g fill="#FFFFFF">
+    <!-- Upper ribbon: left curved sweep -> flat shoulder -> diagonal -> sharp right blade -->
+    <path d="M136 74 C150 56, 162 32, 174 20 L200 20 L226 44 L268 18 L224 58 L194 34 L180 34 C168 46, 156 62, 136 74 Z" />
+
+    <!-- Lower parallel diagonal & upward wing -->
+    <path d="M178 40 L189 40 L226 70 L256 36 L246 56 L225 78 L178 40 Z" />
+
+    <!-- Razor-thin speed slice extending top-right -->
+    <polygon points="228,36 278,6 280,8 230,39" />
+  </g>
+
+  <!-- ═══ NEUKVANE GEOMETRIC SLANTED WORDMARK ══════════════════════════════ -->
+  <!-- Slanted -12deg geometric paths matching the emblem's futuristic styling -->
+  <g transform="translate(26, 94) skewX(-16)" fill="#FFFFFF">
+    <!-- N -->
+    <path d="M0 24 L0 0 L5 0 L22 18 L22 0 L26 0 L26 24 L21 24 L4 6 L4 24 Z" />
+
+    <!-- E (triple-bar emblem style) -->
+    <g transform="translate(42, 0)">
+      <rect x="0" y="0" width="24" height="3.6" />
+      <rect x="0" y="10.2" width="21" height="3.6" />
+      <rect x="0" y="20.4" width="24" height="3.6" />
+    </g>
+
+    <!-- U -->
+    <path d="M82 0 L86.5 0 L86.5 15 C86.5 19, 89.5 20.5, 95 20.5 C100.5 20.5, 103.5 19, 103.5 15 L103.5 0 L108 0 L108 15.5 C108 21.5, 103 24.2, 95 24.2 C87 24.2, 82 21.5, 82 15.5 Z" />
+
+    <!-- K -->
+    <path d="M124 0 L128.5 0 L128.5 11 L143 0 L149.5 0 L134 11.8 L150 24 L143.2 24 L128.5 12.6 L128.5 24 L124 24 Z" />
+
+    <!-- V -->
+    <path d="M163 0 L168 0 L178 19.5 L188 0 L193 0 L180.5 24 L175.5 24 Z" />
+
+    <!-- A (open chevron) -->
+    <path d="M206 24 L218.5 0 L223.5 0 L236 24 L231 24 L221 4.5 L211 24 Z" />
+
+    <!-- N -->
+    <g transform="translate(250, 0)">
+      <path d="M0 24 L0 0 L5 0 L22 18 L22 0 L26 0 L26 24 L21 24 L4 6 L4 24 Z" />
+    </g>
+
+    <!-- E (triple-bar emblem style) -->
+    <g transform="translate(292, 0)">
+      <rect x="0" y="0" width="24" height="3.6" />
+      <rect x="0" y="10.2" width="21" height="3.6" />
+      <rect x="0" y="20.4" width="24" height="3.6" />
+    </g>
+  </g>
+</svg>
